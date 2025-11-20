@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Virtual – Protótipo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Contauro</h1>
+    <h1>Artigos Esportivos</h1>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#carrinho">Carrinho</a></li>
+            <li><a href="#checkout">Checkout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="banner">
+        <img src="img.jpg/logo.jpg" alt="Banner da loja">
+        <h2>Bem-vindo(a) à nossa loja!</h2>
+        <p>Escolha seus produtos e adicione ao carrinho.</p>
+    </section>
+
+    <section id="produtos">
+        <h2 class="titulo">Produtos</h2>
+
+        <div class="catalogo">
+
+            <div class="produto">
+                <img src="img.jpg/camisa.jpg" alt="Produto 1">
+                <h3>Camisa Esportiva Dry-fit</h3>
+                <p class="preco">R$ 79,90</p>
+                <button onclick="addCarrinho('Camisa Esportiva', 79.90)">Adicionar</button>
+            </div>
+
+            <div class="produto">
+                <img src="img.jpg/fone.webp" alt="Produto 2">
+                <h3>Fone de Ouvido Resistente à Água</h3>
+                <p class="preco">R$ 149,90</p>
+                <button onclick="addCarrinho('Fone de Ouvido', 149.90)">Adicionar</button>
+            </div>
+
+            <div class="produto">
+                <img src="img.jpg/mochila.jpg" alt="Produto 3">
+                <h3>Mochila Esportiva</h3>
+                <p class="preco">R$ 99,90</p>
+                <button onclick="addCarrinho('Mochila Escolar', 99.90)">Adicionar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="carrinho">
+        <h2>Carrinho de Compras</h2>
+        <ul id="listaCarrinho"></ul>
+        <h3>Total: R$ <span id="total">0.00</span></h3>
+    </section>
+
+    <section id="checkout">
+        <h2>Finalizar Compra</h2>
+
+        <form id="formCheckout">
+            <label>Nome Completo:</label>
+            <input type="text" id="nome" required>
+
+            <label>E-mail:</label>
+            <input type="email" id="email" required>
+
+            <label>Endereço:</label>
+            <input type="text" id="endereco" required>
+
+            <button type="submit">Enviar Pedido</button>
+        </form>
+
+        <p id="confirmacao"></p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Protótipo desenvolvido para fins acadêmicos.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

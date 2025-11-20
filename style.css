@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #d6d6d6;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #2d4f73;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.menu a {
+    color: #2d4f73;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #1a3b5d;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+#banner {
+    text-align: center;
+    padding: 20px;
+}
+
+#banner img {
+    width: 100%;
+    max-height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.15);
+}
+
+#banner h2 {
+    color: #2d4f73;
+}
+
+#banner p {
+    color: #555;
+}
+
+.catalogo {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.produto {
+    background: #ffffff;
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e6e6e6;
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.produto h3 {
+    color: #2d4f73;
+    font-size: 20px;
+}
+
+.produto .preco {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #3c6fa5;
+}
+
+button {
+    padding: 10px;
+    background: #3c6fa5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #325c87;
+}
+
+#carrinho {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    border: 1px solid #e5e9f0;
+}
+
+#carrinho h2 {
+    color: #2d4f73;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#listaCarrinho {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#listaCarrinho li {
+    background: #f9fbfd;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #dfe6ee;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #2d4f73;
+    font-size: 15px;
+}
+
+#listaCarrinho li button {
+    padding: 6px 12px;
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#listaCarrinho li button:hover {
+    background: #c0392b;
+}
+
+#total {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    color: #2d4f73;
+}
+
+#checkout {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e5e9f0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+#checkout h2 {
+    color: #2d4f73;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    font-size: 14px;
+    color: #2d4f73;
+    font-weight: 500;
+}
+
+input {
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #cbd5e0;
+    color: #333;
+    border-radius: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3c6fa5;
+    box-shadow: 0 0 6px rgba(60, 111, 165, 0.35);
+}
+
+#checkout button {
+    margin-top: 10px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #3c6fa5, #2d4f73);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#checkout button:hover {
+    background: linear-gradient(135deg, #315b88, #243f5c);
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: #ffffff;
+    color: #2d4f73;
+    border-top: 1px solid #d6d6d6;
+}
